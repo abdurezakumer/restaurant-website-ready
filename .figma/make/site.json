@@ -1,0 +1,8 @@
+{
+  "title": "Restaurant and Café Website",
+  "description": "A restaurant and café website built with React, Vite, and Tailwind CSS.",
+  "language": "en",
+  "robots": {
+    "index": true
+  }
+}
